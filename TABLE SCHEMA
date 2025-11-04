@@ -1,0 +1,10 @@
+SERVICES PRICING: `price_ID`, `service_ID`, `size_ID`, `price`, `created_at`
+SERVICES: `service_ID`, `service_name`, `service_desc`, `created_at`
+VEHICLESIZES: `size_ID`, `size_name`, `created_at`
+
+PROMO: `promo_ID`, `promo_name`, `promo_desc`, `created_at`
+PROMO_PRICING: `promo_pricing_ID`, `promo_ID`, `size_ID`, `price`, `created_at`
+
+BOOKINGS: `booking_ID`, `customer_ID`, `model`, `brand`, `plate_number`, `vehicle_images`, `booking_type`, `reference_ID`, `vehicle_size_ID`, `booking_date`, `booking_time`, `proof_of_payment`, `total_price`, `status`, `date_confirmed`, `date_rejected`, `created_at`
+
+CUSTOMER: `customer_ID`, `firstname`, `middlename`, `lastname`, `suffix`, `gender`, `birthdate`, `unit_street_num`, `barangay`, `city_municipality`, `province`, `zip_code`, `contact`, `email`, `password`, `profile_img`, `is_password_changed`, `is_verified`, `verification_code`, `created_at`
